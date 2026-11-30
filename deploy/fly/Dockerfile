@@ -50,7 +50,7 @@ COPY apps/conversation/ ./
 ENV ZOEN_MODEL=openai-compatible/hy3-free
 RUN node ./node_modules/eve/bin/eve.js build
 
-FROM postgres:18
+FROM postgres:19
 RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install --yes --no-install-recommends \
       ca-certificates=20250419 curl=8.14.1-2+deb13u4 supervisor=4.2.5-3 python3=3.13.5-1 \
